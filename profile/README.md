@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.snapbeauty.cn/">
-    <img src="./assets/banner-1.4.7.png" alt="SnapBeauty — Next-Gen AI Beauty, Naturally Radiant" width="100%" />
+    <img src="./assets/banner-1.4.7-light.png" alt="SnapBeauty — Next-Gen AI Beauty, Naturally Radiant" width="100%" />
   </a>
 </p>
 
